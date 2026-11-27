@@ -1,0 +1,4 @@
+[LevelConfig]
+High=10
+Low=119
+Level=0

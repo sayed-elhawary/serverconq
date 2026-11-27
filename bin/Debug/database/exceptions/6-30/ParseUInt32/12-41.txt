@@ -1,0 +1,11 @@
+----Exception message----
+Value was either too large or too small for a UInt32.
+----End of exception message----
+
+----Stack trace----
+   at System.Number.ParseUInt32(String value, NumberStyles options, NumberFormatInfo numfmt)
+   at KhaledMohamed.Booths.CreateBooths() in c:\Users\Administrator\Downloads\Source Mr.khled V3\KhaledMohamed-Project\Classes\Booths.cs:line 341
+   at KhaledMohamed.Booths.Load() in c:\Users\Administrator\Downloads\Source Mr.khled V3\KhaledMohamed-Project\Classes\Booths.cs:line 121
+   at KhaledMohamed.Program.Main(String[] args) in c:\Users\Administrator\Downloads\Source Mr.khled V3\System (KhaledMohamed)\Program.cs:line 358
+----End of stack trace----
+

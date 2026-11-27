@@ -1,0 +1,9 @@
+----Exception message----
+Object reference not set to an instance of an object.
+----End of exception message----
+
+----Stack trace----
+   at KhaledMohamed.Game.TeamArena.Clear(GameState client) in c:\Users\Administrator\Downloads\Source Mr.khled V5\Game\Features\Tournaments\TeamArena.cs:line 1196
+   at KhaledMohamed.Client.GameState.ShutDown() in c:\Users\Administrator\Downloads\Source Mr.khled V5\Client\GameState.cs:line 975
+----End of stack trace----
+

@@ -1,0 +1,12 @@
+----Exception message----
+Column 'SuscribtionDate' does not belong to table table.
+----End of exception message----
+
+----Stack trace----
+   at System.Data.DataRow.GetDataColumn(String columnName)
+   at System.Data.DataRow.IsNull(String columnName)
+   at KhaledMohamed.Database.MySqlReader.ReadInt64(String columnName) in F:\New folder (2)\khaled\New folder\Database\MySql\MySqlReader.cs:line 115
+   at KhaledMohamed.Database.VipTable.LoadAllVips() in F:\New folder (2)\khaled\New folder\KhaledMohamed-Project\New Quests\Old\VIP.cs:line 30
+   at KhaledMohamed.Program.Main(String[] args) in F:\New folder (2)\khaled\New folder\Edit Server\Program.cs:line 482
+----End of stack trace----
+

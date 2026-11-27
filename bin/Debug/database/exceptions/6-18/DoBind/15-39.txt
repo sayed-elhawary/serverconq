@@ -1,0 +1,11 @@
+----Exception message----
+Only one usage of each socket address (protocol/network address/port) is normally permitted
+----End of exception message----
+
+----Stack trace----
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at KhaledMohamed.Network.Sockets.ServerSocket.Prepare(Int32 port, IPProtectionLevel protectionLevel) in d:\Games\Conquer Online 3.0\Source Mr.khled V4\Network\Sockets\ServerSocket.cs:line 48
+   at KhaledMohamed.Program.Main(String[] args) in d:\Games\Conquer Online 3.0\Source Mr.khled V4\System (KhaledMohamed)\Program.cs:line 331
+----End of stack trace----
+

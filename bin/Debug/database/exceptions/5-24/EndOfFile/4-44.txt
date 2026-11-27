@@ -1,0 +1,14 @@
+----Exception message----
+Unable to read beyond the end of the stream.
+----End of exception message----
+
+----Stack trace----
+   at System.IO.__Error.EndOfFile()
+   at System.IO.BinaryReader.ReadString()
+   at KhaledMohamed.Game.ElitePK.LoadTop8() in d:\Games\Conquer Online 3.0\loma\Khaled Mohamed\Game\ElitePK.cs:line 111
+   at KhaledMohamed.Game.ElitePK..ctor(Int32 group) in d:\Games\Conquer Online 3.0\loma\Khaled Mohamed\Game\ElitePK.cs:line 67
+   at KhaledMohamed.Game.ElitePKTournament.Create() in d:\Games\Conquer Online 3.0\loma\Khaled Mohamed\Game\Features\Tournaments\ElitePKTournament.cs:line 136
+   at KhaledMohamed.World.CreateTournaments() in d:\Games\Conquer Online 3.0\loma\Khaled Mohamed\World.cs:line 94
+   at KhaledMohamed.Program.Main(String[] args) in d:\Games\Conquer Online 3.0\loma\Khaled Mohamed\System (KhaledMohamed)\Program.cs:line 321
+----End of stack trace----
+

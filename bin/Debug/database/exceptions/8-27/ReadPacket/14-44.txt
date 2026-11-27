@@ -1,0 +1,17 @@
+----Exception message----
+Table 'cq.vipdays' doesn't exist
+----End of exception message----
+
+----Stack trace----
+   at MySql.Data.MySqlClient.MySqlStream.ReadPacket()
+   at MySql.Data.MySqlClient.NativeDriver.GetResult(Int32& affectedRow, Int32& insertedId)
+   at MySql.Data.MySqlClient.Driver.NextResult(Int32 statementId)
+   at MySql.Data.MySqlClient.MySqlDataReader.NextResult()
+   at MySql.Data.MySqlClient.MySqlCommand.ExecuteReader(CommandBehavior behavior)
+   at MySql.Data.MySqlClient.MySqlCommand.ExecuteNonQuery()
+   at KhaledMohamed.Database.MySqlCommand.Execute(MySqlConnection conn) in c:\Users\Lucky\Desktop\Source Mr.khled V3\Database\MySql\MySqlCommand.cs:line 377
+   at KhaledMohamed.Database.MySqlCommand.Execute() in c:\Users\Lucky\Desktop\Source Mr.khled V3\Database\MySql\MySqlCommand.cs:line 346
+   at KhaledMohamed.VIPDays.Save(GameState client) in c:\Users\Lucky\Desktop\Source Mr.khled V3\System (KhaledMohamed)\System VIPDays\VIPDays.cs:line 69
+   at KhaledMohamed.Client.GameState.ShutDown() in c:\Users\Lucky\Desktop\Source Mr.khled V3\Client\GameState.cs:line 940
+----End of stack trace----
+

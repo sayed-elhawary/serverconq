@@ -1,0 +1,10 @@
+----Exception message----
+Object reference not set to an instance of an object.
+----End of exception message----
+
+----Stack trace----
+   at Naruto.Database.MonsterInformation.Drop(Entity killer) in C:\Users\Administrator\Desktop\Naruto-Co\System (2019)\MonsterTable.cs:line 495
+   at Naruto.Game.Entity.Die(Entity killer) in C:\Users\Administrator\Desktop\Naruto-Co\Game\Entity.cs:line 4091
+   at Naruto.Game.Attacking.Calculate.AutoRespone(Entity attacker, Entity attacked, Int32& Damage) in C:\Users\Administrator\Desktop\Naruto-Co\Game\Attacking\Calculate.cs:line 282
+----End of stack trace----
+

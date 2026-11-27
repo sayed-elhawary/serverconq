@@ -1,0 +1,9 @@
+----Exception message----
+Object reference not set to an instance of an object.
+----End of exception message----
+
+----Stack trace----
+   at Naruto.Game.TeamArena.Clear(GameState client) in C:\Users\Administrator\Desktop\Naruto-Co\Game\Features\Tournaments\TeamArena.cs:line 1196
+   at Naruto.Client.GameState.ShutDown() in C:\Users\Administrator\Desktop\Naruto-Co\Client\GameState.cs:line 956
+----End of stack trace----
+

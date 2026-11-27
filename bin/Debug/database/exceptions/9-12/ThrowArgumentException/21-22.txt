@@ -1,0 +1,11 @@
+----Exception message----
+An item with the same key has already been added.
+----End of exception message----
+
+----Stack trace----
+   at System.ThrowHelper.ThrowArgumentException(ExceptionResource resource)
+   at System.Collections.Generic.Dictionary`2.Insert(TKey key, TValue value, Boolean add)
+   at KhaledMohamed.Network.GamePackets.MsgRankMemberShow.UpdateBestEntity() in c:\Users\Lucky\Desktop\Source Mr.khled V4\System (KhaledMohamed)\Upgrade\Perfection\Perfection.cs:line 1130
+   at KhaledMohamed.Program.Main(String[] args) in c:\Users\Lucky\Desktop\Source Mr.khled V4\Edit Server\Program.cs:line 305
+----End of stack trace----
+

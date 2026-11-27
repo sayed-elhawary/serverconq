@@ -1,0 +1,17 @@
+----Exception message----
+Duplicate entry '1015795-616' for key 1
+----End of exception message----
+
+----Stack trace----
+   at MySql.Data.MySqlClient.MySqlStream.ReadPacket()
+   at MySql.Data.MySqlClient.NativeDriver.GetResult(Int32& affectedRow, Int32& insertedId)
+   at MySql.Data.MySqlClient.Driver.NextResult(Int32 statementId)
+   at MySql.Data.MySqlClient.MySqlDataReader.NextResult()
+   at MySql.Data.MySqlClient.MySqlCommand.ExecuteReader(CommandBehavior behavior)
+   at MySql.Data.MySqlClient.MySqlCommand.ExecuteNonQuery()
+   at Naruto.Database.MySqlCommand.Execute(MySqlConnection conn) in C:\Users\Administrator\Desktop\Naruto-Co\Database\MySql\MySqlCommand.cs:line 359
+   at Naruto.Database.MySqlCommand.Execute() in C:\Users\Administrator\Desktop\Naruto-Co\Database\MySql\MySqlCommand.cs:line 328
+   at Naruto.Database.SkillTable.SaveProficiencies(GameState client) in C:\Users\Administrator\Desktop\Naruto-Co\Database\SkillTable.cs:line 196
+   at Naruto.Client.GameState.ShutDown() in C:\Users\Administrator\Desktop\Naruto-Co\Client\GameState.cs:line 915
+----End of stack trace----
+

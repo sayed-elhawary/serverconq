@@ -1,0 +1,10 @@
+----Exception message----
+Object reference not set to an instance of an object.
+----End of exception message----
+
+----Stack trace----
+   at KhaledMohamed.Network.Writer.WriteStringWithLength(String arg, Int32 offset, Byte[] buffer) in F:\sourc\New folder\ServerBase\Writer.cs:line 29
+   at KhaledMohamed.Network.GamePackets.MentorInformation.set_Mentor_Name(String value) in F:\sourc\New folder\Network\GamePackets\MentorInformation.cs:line 121
+   at KhaledMohamed.Client.GameState.ShutDown() in F:\sourc\New folder\Client\GameState.cs:line 1044
+----End of stack trace----
+

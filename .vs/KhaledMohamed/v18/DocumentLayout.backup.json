@@ -1,0 +1,247 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\sourc\\New folder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|F:\\sourc\\New folder\\npcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|solutionrelative:npcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|f:\\sourc\\new folder\\game\\features\\tournaments\\treasurebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|solutionrelative:game\\features\\tournaments\\treasurebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|f:\\sourc\\new folder\\game\\attacking\\calculate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|solutionrelative:game\\attacking\\calculate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|F:\\sourc\\New folder\\network\\packethandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|solutionrelative:network\\packethandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|F:\\sourc\\New folder\\edit server\\nobility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|solutionrelative:edit server\\nobility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|F:\\sourc\\New folder\\edit server\\serverrates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|solutionrelative:edit server\\serverrates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|F:\\sourc\\New folder\\loaderprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|solutionrelative:loaderprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|F:\\sourc\\New folder\\game\\attacking\\handle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|solutionrelative:game\\attacking\\handle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|F:\\sourc\\New folder\\game\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|solutionrelative:game\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|F:\\sourc\\New folder\\game\\attacking\\battle\\pvp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|solutionrelative:game\\attacking\\battle\\pvp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|F:\\sourc\\New folder\\edit server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|solutionrelative:edit server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|F:\\sourc\\New folder\\world.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|solutionrelative:world.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|F:\\sourc\\New folder\\game\\calculations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|solutionrelative:game\\calculations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|F:\\sourc\\New folder\\edit server\\cpanal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}|KhaledMohamed.csproj|solutionrelative:edit server\\cpanal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TreasureBox.cs",
+              "DocumentMoniker": "F:\\sourc\\New folder\\Game\\Features\\Tournaments\\TreasureBox.cs",
+              "RelativeDocumentMoniker": "Game\\Features\\Tournaments\\TreasureBox.cs",
+              "ToolTip": "F:\\sourc\\New folder\\Game\\Features\\Tournaments\\TreasureBox.cs",
+              "RelativeToolTip": "Game\\Features\\Tournaments\\TreasureBox.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAswH8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T22:45:19.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Calculate.cs",
+              "DocumentMoniker": "F:\\sourc\\New folder\\Game\\Attacking\\Calculate.cs",
+              "RelativeDocumentMoniker": "Game\\Attacking\\Calculate.cs",
+              "ToolTip": "F:\\sourc\\New folder\\Game\\Attacking\\Calculate.cs",
+              "RelativeToolTip": "Game\\Attacking\\Calculate.cs",
+              "ViewState": "AgIAAFAFAAAAAAAAAAAswGQFAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T22:38:55.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PacketHandler.cs",
+              "DocumentMoniker": "F:\\sourc\\New folder\\Network\\PacketHandler.cs",
+              "RelativeDocumentMoniker": "Network\\PacketHandler.cs",
+              "ToolTip": "F:\\sourc\\New folder\\Network\\PacketHandler.cs",
+              "RelativeToolTip": "Network\\PacketHandler.cs",
+              "ViewState": "AgIAAOiIAAAAAAAAAAAswPqIAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T22:07:03.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Npcs.cs",
+              "DocumentMoniker": "F:\\sourc\\New folder\\Npcs.cs",
+              "RelativeDocumentMoniker": "Npcs.cs",
+              "ToolTip": "F:\\sourc\\New folder\\Npcs.cs",
+              "RelativeToolTip": "Npcs.cs",
+              "ViewState": "AgIAAMqeAAAAAAAAAAAswN6eAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T20:30:39.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Nobility.cs",
+              "DocumentMoniker": "F:\\sourc\\New folder\\Edit Server\\Nobility.cs",
+              "RelativeDocumentMoniker": "Edit Server\\Nobility.cs",
+              "ToolTip": "F:\\sourc\\New folder\\Edit Server\\Nobility.cs",
+              "RelativeToolTip": "Edit Server\\Nobility.cs",
+              "ViewState": "AgIAAAcBAAAAAAAAAAA7wBsBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T23:41:34.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ServerRates.cs",
+              "DocumentMoniker": "F:\\sourc\\New folder\\Edit Server\\ServerRates.cs",
+              "RelativeDocumentMoniker": "Edit Server\\ServerRates.cs",
+              "ToolTip": "F:\\sourc\\New folder\\Edit Server\\ServerRates.cs",
+              "RelativeToolTip": "Edit Server\\ServerRates.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAowEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T23:44:00.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoaderProgram.cs",
+              "DocumentMoniker": "F:\\sourc\\New folder\\LoaderProgram.cs",
+              "RelativeDocumentMoniker": "LoaderProgram.cs",
+              "ToolTip": "F:\\sourc\\New folder\\LoaderProgram.cs",
+              "RelativeToolTip": "LoaderProgram.cs",
+              "ViewState": "AgIAAFkBAAAAAAAAAAAuwG0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-14T02:06:40.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\sourc\\New folder\\Edit Server\\Program.cs",
+              "RelativeDocumentMoniker": "Edit Server\\Program.cs",
+              "ToolTip": "F:\\sourc\\New folder\\Edit Server\\Program.cs",
+              "RelativeToolTip": "Edit Server\\Program.cs",
+              "ViewState": "AgIAABYIAAAAAAAAAAAAABYIAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T23:38:15.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PvP.cs",
+              "DocumentMoniker": "F:\\sourc\\New folder\\Game\\Attacking\\Battle\\PvP.cs",
+              "RelativeDocumentMoniker": "Game\\Attacking\\Battle\\PvP.cs",
+              "ToolTip": "F:\\sourc\\New folder\\Game\\Attacking\\Battle\\PvP.cs",
+              "RelativeToolTip": "Game\\Attacking\\Battle\\PvP.cs",
+              "ViewState": "AgIAABMBAAAAAAAAAAAuwCgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T20:47:45.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "F:\\sourc\\New folder\\Game\\Entity.cs",
+              "RelativeDocumentMoniker": "Game\\Entity.cs",
+              "ToolTip": "F:\\sourc\\New folder\\Game\\Entity.cs",
+              "RelativeToolTip": "Game\\Entity.cs",
+              "ViewState": "AgIAAK0bAAAAAAAAAAA7wMEbAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T23:36:49.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Handle.cs",
+              "DocumentMoniker": "F:\\sourc\\New folder\\Game\\Attacking\\Handle.cs",
+              "RelativeDocumentMoniker": "Game\\Attacking\\Handle.cs",
+              "ToolTip": "F:\\sourc\\New folder\\Game\\Attacking\\Handle.cs",
+              "RelativeToolTip": "Game\\Attacking\\Handle.cs",
+              "ViewState": "AgIAALEzAAAAAAAAAAAuwMUzAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-14T01:27:42.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "World.cs",
+              "DocumentMoniker": "F:\\sourc\\New folder\\World.cs",
+              "RelativeDocumentMoniker": "World.cs",
+              "ToolTip": "F:\\sourc\\New folder\\World.cs",
+              "RelativeToolTip": "World.cs",
+              "ViewState": "AgIAANULAAAAAAAAAAAAwAMMAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T23:46:50.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Calculations.cs",
+              "DocumentMoniker": "F:\\sourc\\New folder\\Game\\Calculations.cs",
+              "RelativeDocumentMoniker": "Game\\Calculations.cs",
+              "ToolTip": "F:\\sourc\\New folder\\Game\\Calculations.cs",
+              "RelativeToolTip": "Game\\Calculations.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T22:38:42.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CPanal.cs",
+              "DocumentMoniker": "F:\\sourc\\New folder\\Edit Server\\CPanal.cs",
+              "RelativeDocumentMoniker": "Edit Server\\CPanal.cs",
+              "ToolTip": "F:\\sourc\\New folder\\Edit Server\\CPanal.cs",
+              "RelativeToolTip": "Edit Server\\CPanal.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAywBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T23:39:54.667Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

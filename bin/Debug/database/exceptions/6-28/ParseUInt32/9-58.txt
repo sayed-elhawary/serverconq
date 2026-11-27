@@ -1,0 +1,11 @@
+----Exception message----
+Input string was not in a correct format.
+----End of exception message----
+
+----Stack trace----
+   at System.Number.ParseUInt32(String value, NumberStyles options, NumberFormatInfo numfmt)
+   at KhaledMohamed.Game.Features.Flowers.Read(String aLine) in c:\Users\Administrator\Downloads\Source Mr.khled V3\Game\Features\Flowers\Flowers.cs:line 140
+   at KhaledMohamed.Database.Flowers.LoadFlowers() in c:\Users\Administrator\Downloads\Source Mr.khled V3\Database\FlowersTable.cs:line 49
+   at KhaledMohamed.Program.Main(String[] args) in c:\Users\Administrator\Downloads\Source Mr.khled V3\System (KhaledMohamed)\Program.cs:line 244
+----End of stack trace----
+

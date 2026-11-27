@@ -1,0 +1,9 @@
+----Exception message----
+Index was outside the bounds of the array.
+----End of exception message----
+
+----Stack trace----
+   at Naruto.Database.InnerPowerTable.Load() in C:\Users\Administrator\Desktop\Naruto-Co\System (2019)\Upgrade\InnerPower\InnerPowerTable.cs:line 173
+   at Naruto.Program.Main(String[] args) in C:\Users\Administrator\Desktop\Naruto-Co\System (2019)\Program.cs:line 253
+----End of stack trace----
+

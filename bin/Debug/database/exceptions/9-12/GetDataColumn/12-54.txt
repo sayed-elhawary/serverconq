@@ -1,0 +1,12 @@
+----Exception message----
+Column 'TotalPerfectionScore' does not belong to table table.
+----End of exception message----
+
+----Stack trace----
+   at System.Data.DataRow.GetDataColumn(String columnName)
+   at System.Data.DataRow.IsNull(String columnName)
+   at KhaledMohamed.Database.MySqlReader.ReadUInt32(String columnName) in c:\Users\Lucky\Desktop\Source Mr.khled V4\Database\MySql\MySqlReader.cs:line 108
+   at KhaledMohamed.Network.GamePackets.MsgUserAbilityScore.GetRankingList() in c:\Users\Lucky\Desktop\Source Mr.khled V4\System (KhaledMohamed)\Upgrade\Perfection\Perfection.cs:line 48
+   at KhaledMohamed.Program.Main(String[] args) in c:\Users\Lucky\Desktop\Source Mr.khled V4\Edit Server\Program.cs:line 303
+----End of stack trace----
+

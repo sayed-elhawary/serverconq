@@ -1,0 +1,710 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{0B21AD8E-332D-483B-B7CB-6ACA1769DF4D}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>KhaledMohamed</RootNamespace>
+    <AssemblyName>KhaledMohamed</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+    <StartupObject>KhaledMohamed.Program</StartupObject>
+    <SignManifests>false</SignManifests>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <RunPostBuildEvent>OnBuildSuccess</RunPostBuildEvent>
+    <ApplicationIcon>KhaledMohamed.ico</ApplicationIcon>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;UNSAFE;</DefineConstants>
+    <ErrorReport>queue</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DocumentationFile>
+    </DocumentationFile>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <NoWarn>
+    </NoWarn>
+    <FileAlignment>8192</FileAlignment>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <OutputPath>bin\Debug\</OutputPath>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <CodeAnalysisIgnoreBuiltInRules>true</CodeAnalysisIgnoreBuiltInRules>
+    <DefineConstants>TRACE;DEBUG</DefineConstants>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
+    <OutputPath>bin\Release\</OutputPath>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <CodeAnalysisIgnoreBuiltInRuleSets>true</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Crypto, Version=1.7.4114.6375, Culture=neutral, PublicKeyToken=0e99375e54769942">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\BouncyCastle.Crypto.dll</HintPath>
+    </Reference>
+    <Reference Include="CO2_CORE_DLC, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\CO2_CORE_DLC.dll</HintPath>
+    </Reference>
+    <Reference Include="CO2_CORE_DLL, Version=1.0.0.20, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\CO2_CORE_DLL.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Extensions, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="HandEvaluator, Version=1.2.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\HandEvaluator.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="LoaderServer, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\LoaderServer.dll</HintPath>
+    </Reference>
+    <Reference Include="msvcrt">
+      <HintPath>bin\Debug\msvcrt.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="MySql.Data, Version=6.3.6.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\MySql.Data.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="protobuf-net, Version=2.0.0.668, Culture=neutral, PublicKeyToken=257b51d87d2e4d67, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Users\ali\Downloads\Compressed\DataBase\protobuf-net.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.Services.Client" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.DirectoryServices.AccountManagement" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="SystemExtensions, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\SystemExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Control Npcs\Npc\ShaDowNpcControl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Control Npcs\Npc\ShaDowNpcControl.designer.cs">
+      <DependentUpon>ShaDowNpcControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Database\FlowersTable.cs" />
+    <Compile Include="Database\MagicTypeOP.cs" />
+    <Compile Include="Database\SignInTable.cs" />
+    <Compile Include="Database\StorageItem.cs" />
+    <Compile Include="Database\WardrobeTable.cs" />
+    <Compile Include="Edit Server\CPanal.cs" />
+    <Compile Include="Edit Server\MonsterTable.cs" />
+    <Compile Include="Edit Server\Nobility.cs" />
+    <Compile Include="Edit Server\Program.cs" />
+    <Compile Include="Edit Server\ServerRates.cs" />
+    <Compile Include="Game\Attacking\WindWalker.cs" />
+    <Compile Include="Game\ElitePK.cs" />
+    <Compile Include="Game\Features\Flowers\FairySpawn.cs" />
+    <Compile Include="Game\Features\Flowers\SendFlower.cs" />
+    <Compile Include="Game\Features\Tournaments\ElitePKTournament.cs" />
+    <Compile Include="Game\Features\Tournaments\TreasureBox.cs" />
+    <Compile Include="Game\Features\Tournaments\Warprizes.cs" />
+    <Compile Include="Game\Time64.cs" />
+    <Compile Include="KhaledMohamed-Project\HouseTable.cs" />
+    <Compile Include="KhaledMohamed-Project\Lobby.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\New\StatuesWar.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\Old\DizzyLand.cs" />
+    <Compile Include="KhaledMohamed-Project\SkillTeam\SkillPk.cs" />
+    <Compile Include="KhaledMohamed-Project\SkillTeam\SkillPkBarckets.cs" />
+    <Compile Include="KhaledMohamed-Project\SkillTeam\SkillPkMatchStats.cs" />
+    <Compile Include="KhaledMohamed-Project\SkillTeam\SkillPkMatchUI.cs" />
+    <Compile Include="KhaledMohamed-Project\SkillTeam\SkillPkSetName.cs" />
+    <Compile Include="KhaledMohamed-Project\SkillTeam\SkillPkTop.cs" />
+    <Compile Include="KhaledMohamed-Project\SkillTeam\TeamPk.cs" />
+    <Compile Include="KhaledMohamed-Project\SkillTeam\TeamPkBrackets.cs" />
+    <Compile Include="KhaledMohamed-Project\SkillTeam\TeamPkMatchStats.cs" />
+    <Compile Include="KhaledMohamed-Project\SkillTeam\TeamPkMatchUI.cs" />
+    <Compile Include="KhaledMohamed-Project\SkillTeam\TeamPkTop.cs" />
+    <Compile Include="KhaledMohamed-Project\SkillTeam\TeamPKWager.cs" />
+    <Compile Include="KhaledMohamed-Project\SkillTeam\TeamSetName.cs" />
+    <Compile Include="KhaledMohamed-Project\Wardrobe.cs" />
+    <Compile Include="Game\Attacking\Attacking.cs" />
+    <Compile Include="Game\BotShop.cs" />
+    <Compile Include="Database\vipLottery.cs" />
+    <Compile Include="Game\Features\Challenge.cs" />
+    <Compile Include="LoaderProgram.cs" />
+    <Compile Include="Network\AuthPackets\Auth.cs" />
+    <Compile Include="Network\AuthPackets\Forward.cs" />
+    <Compile Include="Network\AuthPackets\PasswordCryptographySeed.cs" />
+    <Compile Include="Network\ConcurrentPacketQueue.cs" />
+    <Compile Include="Network\Cryptography\AuthCryptography.cs" />
+    <Compile Include="Network\Cryptography\GameCryptography.cs" />
+    <Compile Include="Network\Cryptography\LoaderEncryption.cs" />
+    <Compile Include="Network\Cryptography\RC5.cs" />
+    <Compile Include="Network\Cryptography\RC5Exception.cs" />
+    <Compile Include="Network\GamePackets\AddToTeam.cs" />
+    <Compile Include="Network\GamePackets\ApprenticeInformation.cs" />
+    <Compile Include="Network\GamePackets\ArenaStatistic.cs" />
+    <Compile Include="Network\GamePackets\ArsenalCommand.cs" />
+    <Compile Include="Network\GamePackets\ArsenalTab.cs" />
+    <Compile Include="Network\GamePackets\ArsenalView.cs" />
+    <Compile Include="Network\GamePackets\Attack.cs" />
+    <Compile Include="Network\GamePackets\AutoInvite.cs" />
+    <Compile Include="Network\GamePackets\BlackSpotPacket.cs" />
+    <Compile Include="Network\GamePackets\BoothItem.cs" />
+    <Compile Include="Network\GamePackets\Broadcast.cs" />
+    <Compile Include="Network\GamePackets\ChampionStatistic.cs" />
+    <Compile Include="Network\GamePackets\CharacterInfo.cs" />
+    <Compile Include="Network\GamePackets\Chi.cs" />
+    <Compile Include="Network\GamePackets\ChiPowers.cs" />
+    <Compile Include="Network\GamePackets\ClanAnnounce.cs" />
+    <Compile Include="Network\GamePackets\ClanMembers.cs" />
+    <Compile Include="Network\GamePackets\ClanRelation.cs" />
+    <Compile Include="Network\GamePackets\Clans\Clan_Arena.cs" />
+    <Compile Include="Network\GamePackets\ClientEquip.cs" />
+    <Compile Include="Network\GamePackets\Compose.cs" />
+    <Compile Include="Network\GamePackets\Connect.cs" />
+    <Compile Include="Network\GamePackets\ConquerItem.cs" />
+    <Compile Include="Network\GamePackets\CurrentLocationPacket.cs" />
+    <Compile Include="Network\GamePackets\Data.cs" />
+    <Compile Include="Network\GamePackets\DetainedItem.cs" />
+    <Compile Include="Network\GamePackets\DHKeyExchange.cs" />
+    <Compile Include="Network\GamePackets\DialyQuestsEffect.cs" />
+    <Compile Include="Network\GamePackets\ElitePKBrackets.cs" />
+    <Compile Include="Network\GamePackets\ElitePKMatchStats.cs" />
+    <Compile Include="Network\GamePackets\ElitePKMatchUI.cs" />
+    <Compile Include="Network\GamePackets\ElitePKRanking.cs" />
+    <Compile Include="Network\GamePackets\ElitePKWager.cs" />
+    <Compile Include="Network\GamePackets\ElitePKWagersList.cs" />
+    <Compile Include="Network\GamePackets\ElitePKWatch.cs" />
+    <Compile Include="Network\GamePackets\EmbedSocket.cs" />
+    <Compile Include="Network\GamePackets\EnitityCreate.cs" />
+    <Compile Include="Network\GamePackets\Enlight.cs" />
+    <Compile Include="Network\GamePackets\FloorItem.cs" />
+    <Compile Include="Network\GamePackets\GameCharacterUpdates.cs" />
+    <Compile Include="Network\GamePackets\Game_ItemSoul.cs" />
+    <Compile Include="Network\GamePackets\GenericRanking.cs" />
+    <Compile Include="Network\GamePackets\GroundMovement.cs" />
+    <Compile Include="Network\GamePackets\GuildCommand.cs" />
+    <Compile Include="Network\GamePackets\GuildMemberList.cs" />
+    <Compile Include="Network\GamePackets\HoldingHands.cs" />
+    <Compile Include="Network\GamePackets\Interaction.cs" />
+    <Compile Include="Network\GamePackets\ItemAdding.cs" />
+    <Compile Include="Network\GamePackets\ItemAddingStabilization.cs" />
+    <Compile Include="Network\GamePackets\ItemLock.cs" />
+    <Compile Include="Network\GamePackets\ItemSoul.cs" />
+    <Compile Include="Network\GamePackets\ItemUsage.cs" />
+    <Compile Include="Network\GamePackets\KnownPersonInfo.cs" />
+    <Compile Include="Network\GamePackets\KnownPersons.cs" />
+    <Compile Include="Network\GamePackets\LastLogin.cs" />
+    <Compile Include="Network\GamePackets\Leadership.cs" />
+    <Compile Include="Network\GamePackets\Mailbox.cs" />
+    <Compile Include="Network\GamePackets\MapStatus.cs" />
+    <Compile Include="Network\GamePackets\MentorApprentice.cs" />
+    <Compile Include="Network\GamePackets\MentorInformation.cs" />
+    <Compile Include="Network\GamePackets\MentorPrize.cs" />
+    <Compile Include="Network\GamePackets\Message.cs" />
+    <Compile Include="Network\GamePackets\MovementHandler.cs" />
+    <Compile Include="Network\GamePackets\MsgPCServerConfig.cs" />
+    <Compile Include="Network\GamePackets\MsgPetInfo.cs" />
+    <Compile Include="Network\GamePackets\MsgSignIn.cs" />
+    <Compile Include="Network\PacketHandler.cs" />
+    <Compile Include="Network\Sockets\BruteForceAttackProtection.cs" />
+    <Compile Include="ServerBase\MsgMagicCoat.cs" />
+    <Compile Include="ServerBase\SkillsAttack.cs" />
+    <Compile Include="System %28KhaledMohamed%29\banned[IP]\IPBan.cs" />
+    <Compile Include="System %28KhaledMohamed%29\C-Panel\Controlpanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="System %28KhaledMohamed%29\C-Panel\Controlpanel.designer.cs">
+      <DependentUpon>Controlpanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="System %28KhaledMohamed%29\C-Panel\LevelControl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="System %28KhaledMohamed%29\C-Panel\LevelControl.designer.cs">
+      <DependentUpon>LevelControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="System %28KhaledMohamed%29\CpuUsage\CpuUsage.cs" />
+    <Compile Include="System %28KhaledMohamed%29\CpuUsage\MemoryCompressor.cs" />
+    <Compile Include="System %28KhaledMohamed%29\NpcCreator\NpcCreator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="System %28KhaledMohamed%29\NpcCreator\NpcCreator.Designer.cs">
+      <DependentUpon>NpcCreator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="System %28KhaledMohamed%29\Poker Mr.khled\PokerBuySilver.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Poker Mr.khled\PokerHandler.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Statue\Statue.cs" />
+    <Compile Include="System %28KhaledMohamed%29\System VIPDays\VIPDays.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\JiangHu\Extensions\Read.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\JiangHu\Extensions\Write.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\JiangHu\GamePackets.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\JiangHu\JiangHu.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\JiangHu\JiangHuStatus.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\JiangHu\JiangHuTable.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\JiangHu\JiangHuwa.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\JiangHu\JiangSender.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\JiangHu\MsgJiangMessage.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\JiangHu\Packet.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\JiangHu\Packets\JiangHu.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\JiangHu\Packets\JiangHuRank.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\JiangHu\Packets\JiangHuStatus.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\JiangHu\Packets\JiangHuUpdate.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\JiangHu\RecycledPacket.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\JiangHu\TalentStatus.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\Rank Nobility\NobilityInfo.cs" />
+    <Compile Include="Network\GamePackets\NpcReply.cs" />
+    <Compile Include="Network\GamePackets\NpcRequest.cs" />
+    <Compile Include="Network\GamePackets\NpcSpawn.cs" />
+    <Compile Include="Network\GamePackets\ObserveEquipment.cs" />
+    <Compile Include="Network\GamePackets\OfflineTGReq.cs" />
+    <Compile Include="Network\GamePackets\OfflineTGSts.cs" />
+    <Compile Include="Network\GamePackets\PacketID.cs" />
+    <Compile Include="Network\GamePackets\Poker.cs" />
+    <Compile Include="Network\GamePackets\PokerTable.cs" />
+    <Compile Include="Network\GamePackets\PopupLevelandBP.cs" />
+    <Compile Include="Network\GamePackets\PrestigeRank.cs" />
+    <Compile Include="Network\GamePackets\PrizeClaimb.cs" />
+    <Compile Include="Network\GamePackets\Proficiency.cs" />
+    <Compile Include="Network\GamePackets\Purification.cs" />
+    <Compile Include="Network\GamePackets\RacePotion.cs" />
+    <Compile Include="Network\GamePackets\RaceRecord.cs" />
+    <Compile Include="Network\GamePackets\RemoveConfiscatedItem.cs" />
+    <Compile Include="Network\GamePackets\RequestInformation.cs" />
+    <Compile Include="Network\GamePackets\ScreenColor.cs" />
+    <Compile Include="Network\GamePackets\ServerTime.cs" />
+    <Compile Include="Network\GamePackets\Skill-Team\CtrlType.cs" />
+    <Compile Include="Network\GamePackets\Skill-Team\Native.cs" />
+    <Compile Include="Network\GamePackets\SkillExperience.cs" />
+    <Compile Include="Network\GamePackets\SlotMachineRequest.cs" />
+    <Compile Include="Network\GamePackets\SlotMachineResponse.cs" />
+    <Compile Include="Network\GamePackets\SobNpcSpawn.cs" />
+    <Compile Include="Network\GamePackets\Spell.cs" />
+    <Compile Include="Network\GamePackets\SpellUse.cs" />
+    <Compile Include="Network\GamePackets\String.cs" />
+    <Compile Include="Network\GamePackets\Team.cs" />
+    <Compile Include="Network\GamePackets\TeamArenaStatistic.cs" />
+    <Compile Include="Network\GamePackets\TitlePacket.cs" />
+    <Compile Include="Network\GamePackets\Trade.cs" />
+    <Compile Include="Network\GamePackets\TradePartner.cs" />
+    <Compile Include="Network\GamePackets\TradePartnerInfo.cs" />
+    <Compile Include="Network\GamePackets\TradePopup.cs" />
+    <Compile Include="Network\GamePackets\TwoMovements.cs" />
+    <Compile Include="Network\GamePackets\Union\MsgLeagueOpt.cs" />
+    <Compile Include="Network\GamePackets\Union\PlanderWar.cs" />
+    <Compile Include="Network\GamePackets\Union\ProgressBar.cs" />
+    <Compile Include="Network\GamePackets\Union\UnionClass.cs" />
+    <Compile Include="Network\GamePackets\Union\UnionTable.cs" />
+    <Compile Include="Network\GamePackets\Update.cs" />
+    <Compile Include="Network\GamePackets\VipStatus.cs" />
+    <Compile Include="Network\GamePackets\VIPTeleport.cs" />
+    <Compile Include="Network\GamePackets\Virgor.cs" />
+    <Compile Include="Network\GamePackets\Warehouse.cs" />
+    <Compile Include="Network\GamePackets\Weather.cs" />
+    <Compile Include="Network\GamePackets\WindowStats.cs" />
+    <Compile Include="Network\MsgAuctionItem.cs" />
+    <Compile Include="Network\Poker.cs" />
+    <Compile Include="Network\Sockets\ClientWrapper.cs" />
+    <Compile Include="Network\Sockets\ServerSocket.cs" />
+    <Compile Include="Network\types.cs" />
+    <Compile Include="Network\VIPAdvanced.cs" />
+    <Compile Include="ServerBase\BitVector32.cs" />
+    <Compile Include="ServerBase\Constants.cs" />
+    <Compile Include="KhaledMohamed-Project\Classes\Advertise.cs" />
+    <Compile Include="KhaledMohamed-Project\Classes\Auras.cs" />
+    <Compile Include="KhaledMohamed-Project\Classes\Booths.cs" />
+    <Compile Include="KhaledMohamed-Project\Classes\BreakingDown.cs" />
+    <Compile Include="KhaledMohamed-Project\Classes\DelayedTask.cs" />
+    <Compile Include="KhaledMohamed-Project\Classes\GuildCondutors.cs" />
+    <Compile Include="KhaledMohamed-Project\Classes\GuildMinDonations.cs" />
+    <Compile Include="KhaledMohamed-Project\Classes\GuildRanks.cs" />
+    <Compile Include="KhaledMohamed-Project\Classes\Pet.cs" />
+    <Compile Include="KhaledMohamed-Project\Classes\RetreatChi.cs" />
+    <Compile Include="KhaledMohamed-Project\Classes\SoulProtection.cs" />
+    <Compile Include="KhaledMohamed-Project\Classes\Way2Heroes.cs" />
+    <Compile Include="ServerBase\Console.cs" />
+    <Compile Include="ServerBase\Counter.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ServerBase\ClassExtensions.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ServerBase\BitConverter.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ServerBase\IniFile.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ServerBase\WeekDay.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ServerBase\Kernel.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Database\MailboxTable.cs" />
+    <Compile Include="Database\StaticShop.cs" />
+    <Compile Include="Game\Attacking\Calculate.cs" />
+    <Compile Include="Game\Attacking\Handle.cs" />
+    <Compile Include="Game\Features\Clans\BotShop\BotShop.cs" />
+    <Compile Include="Game\Features\Flowers\Flowers.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Game\Flags.cs" />
+    <Compile Include="Game\aliLottery.cs" />
+    <Compile Include="Game\Features\Tournaments\UnionWar.cs" />
+    <Compile Include="Game\Features\Tournaments\SuperGuildWar.cs" />
+    <Compile Include="Game\Attacking\Battle\MvP.cs" />
+    <Compile Include="Game\Attacking\Battle\MyMath.cs" />
+    <Compile Include="Game\Attacking\Battle\PvE.cs" />
+    <Compile Include="Game\Attacking\Battle\PvM.cs" />
+    <Compile Include="Game\Attacking\Battle\PvP.cs" />
+    <Compile Include="Database\Shops\ChampionShop.cs" />
+    <Compile Include="Database\Shops\EShopFile.cs" />
+    <Compile Include="Database\Shops\EShopV2File.cs" />
+    <Compile Include="Database\Shops\HonorShop.cs" />
+    <Compile Include="Database\Shops\RacePointShop.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Quest 2019\DailyQuestEnvoy\DailyQuestTable.cs" />
+    <Compile Include="Game\Features\Achievement.cs" />
+    <Compile Include="Game\Attacking\BlessEffect.cs" />
+    <Compile Include="Game\Attacking\DurabilityItems.cs" />
+    <Compile Include="Game\Attacking\GemEffect.cs" />
+    <Compile Include="Game\Attacking\RangeMove.cs" />
+    <Compile Include="Game\ConquerStructures\Society\GuildProfilePacket.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\InnerPower\InnerPower.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\InnerPower\InnerPowerStage.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\InnerPower\InnerPowerTable.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\Activeness\Activeness.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\Activeness\ActivenessTable.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\ChampionPoints\ChampionPoints.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\Perfection\Perfection.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\Perfection\PerfectionTable.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\Perfection\StorageItem.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Quest 2019\HeroOfGame\HeroOfGame.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Quest 2019\[GM]TwinCity\ZeroCarnaval.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\Rank Monster\BossHarmRanking.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\Guild\Guild.cs" />
+    <Compile Include="System Loterry Mr.khled\Lotterypoints.cs" />
+    <Compile Include="System Loterry Mr.khled\LotterySystem.cs" />
+    <Compile Include="System Loterry Mr.khled\LotterySystem\Lotterypoints.cs" />
+    <Compile Include="System Loterry Mr.khled\LotterySystem\LotteryTable.cs" />
+    <Compile Include="System Loterry Mr.khled\LotterySystem\MsgLottery.cs" />
+    <Compile Include="System Loterry Mr.khled\LotteryTable.cs" />
+    <Compile Include="World.cs" />
+    <Compile Include="ServerBase\Writer.cs" />
+    <None Include="app.config" />
+    <None Include="bin\Debug\Mr.khled.exe.config" />
+    <None Include="System %28KhaledMohamed%29\app.config">
+      <SubType>Designer</SubType>
+    </None>
+    <Compile Include="Game\Features\Tournaments\CaptureTheFlag.cs" />
+    <Compile Include="Client\PacketFilter.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\ClanWar.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\Guildarena.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\New\GuildScoreWar.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\New\ClassPoleWar.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\New\NobiltyPoleWar.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\Old\AutoHunt.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\Old\NameChange.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\Old\Npc Script\ObjectExtensions.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="KhaledMohamed-Project\New Quests\Old\Npc Script\ScriptDatabase.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\Old\Npc Script\ScriptEngine\ScriptCollection.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\Old\Npc Script\ScriptEngine\ScriptEngine.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\Old\Npc Script\ScriptEngine\ScriptLanguage.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\Old\Npc Script\ScriptEngine\ScriptSettings.cs" />
+    <Compile Include="KhaledMohamed-Project\Roulette\GamePackets.cs" />
+    <Compile Include="KhaledMohamed-Project\Roulette\MsgRouletteAction.cs" />
+    <Compile Include="KhaledMohamed-Project\Roulette\MsgRouletteCheck.cs" />
+    <Compile Include="KhaledMohamed-Project\Roulette\MsgRoulettedAddNewPlayer.cs" />
+    <Compile Include="KhaledMohamed-Project\Roulette\MsgRouletteNoWinner.cs" />
+    <Compile Include="KhaledMohamed-Project\Roulette\MsgRouletteOpenGui.cs" />
+    <Compile Include="KhaledMohamed-Project\Roulette\MsgRouletteRecord.cs" />
+    <Compile Include="KhaledMohamed-Project\Roulette\MsgRouletteScreen.cs" />
+    <Compile Include="KhaledMohamed-Project\Roulette\MsgRouletteShareBetting.cs" />
+    <Compile Include="KhaledMohamed-Project\Roulette\MsgRouletteSignUp.cs" />
+    <Compile Include="KhaledMohamed-Project\Roulette\MsgRouletteTable.cs" />
+    <Compile Include="KhaledMohamed-Project\Roulette\Roulettes.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\Old\EventAlert2.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\Old\PkExplorer.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\Old\MsgMessageBoard.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\Old\VIP.cs" />
+    <Compile Include="KhaledMohamed-Project\New Quests\Old\WareHousePassword.cs" />
+    <Compile Include="KhaledMohamed-Project\Statue\StatueTable.cs" />
+    <Compile Include="KhaledMohamed-Project\SubClass\SubClass.cs" />
+    <Compile Include="KhaledMohamed-Project\SubClass\Subclasses.cs" />
+    <Compile Include="KhaledMohamed-Project\SubClass\SubClassShow.cs" />
+    <Compile Include="KhaledMohamed-Project\SubClass\SubClassTable.cs" />
+    <Compile Include="KhaledMohamed-Project\Quest Packets\QuestPacket.cs" />
+    <Compile Include="Database\AddingInformationTable.cs" />
+    <Compile Include="Database\ArenaTable.cs" />
+    <Compile Include="Database\ChiTable.cs" />
+    <Compile Include="Database\ClaimItemTable.cs" />
+    <Compile Include="Database\ConquerItemTable.cs" />
+    <Compile Include="Database\ConquerItemInformation.cs" />
+    <Compile Include="Database\DetainedItemTable.cs" />
+    <Compile Include="Database\DMaps.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Database\EntityVariableTable.cs" />
+    <Compile Include="Database\GuildArsenalTable.cs" />
+    <Compile Include="Database\GuildTable.cs" />
+    <Compile Include="Database\ItemAddingTable.cs" />
+    <Compile Include="Database\ItemLog.cs" />
+    <Compile Include="Database\KnownPersons.cs" />
+    <Compile Include="Database\MapsTable.cs" />
+    <Compile Include="Database\MySql\MySqlCommand.cs" />
+    <Compile Include="Database\MySql\MySqlExtensions.cs" />
+    <Compile Include="Database\MySql\MySqlReader.cs" />
+    <Compile Include="Database\NameChange.cs" />
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\Rank Nobility\NobilityTable.cs" />
+    <Compile Include="Database\PoketTables.cs" />
+    <Compile Include="Database\ReincarnationTable.cs" />
+    <Compile Include="Database\Shops\ShopFile.cs" />
+    <Compile Include="Database\SkillTable.cs" />
+    <Compile Include="Database\SpellTable.cs" />
+    <Compile Include="Database\TeamArenaTable.cs" />
+    <Compile Include="Game\Calculations.cs" />
+    <Compile Include="Game\ConquerStructures\ChiPowerStructure.cs" />
+    <Compile Include="Game\ConquerStructures\Society\Arsenal.cs" />
+    <Compile Include="Game\ConquerStructures\Broadcast.cs" />
+    <Compile Include="Game\Features\Tournaments\ClassPK.cs" />
+    <Compile Include="Game\ConquerStructures\Daily.cs" />
+    <Compile Include="Game\Features\Tournaments\KillTheTerrorist.cs" />
+    <Compile Include="Game\ConquerStructures\Mine.cs" />
+    <Compile Include="Game\Features\Tournaments\Quarantine.cs" />
+    <Compile Include="Game\Features\Tournaments\Arena.cs" />
+    <Compile Include="Game\Attacking\InLineAlgorithm.cs" />
+    <Compile Include="Game\Attacking\Sector.cs" />
+    <Compile Include="Game\ConquerStructures\Booth.cs" />
+    <Compile Include="Game\ConquerStructures\Society\Apprentice.cs" />
+    <Compile Include="Game\Features\Tournaments\ClanWar.cs" />
+    <Compile Include="Game\Features\Tournaments\EliteGuildWar.cs" />
+    <Compile Include="Game\Features\Tournaments\GuildWar.cs" />
+    <Compile Include="Game\ConquerStructures\Society\Mentor.cs" />
+    <Compile Include="Game\ConquerStructures\Society\Enemy.cs" />
+    <Compile Include="Game\ConquerStructures\Society\Friend.cs" />
+    <Compile Include="Game\ConquerStructures\Pathfinding\AStar\Calculate.cs" />
+    <Compile Include="Game\ConquerStructures\Pathfinding\AStar\Node.cs" />
+    <Compile Include="Game\ConquerStructures\Pathfinding\AStar\NodeComparer.cs" />
+    <Compile Include="Game\ConquerStructures\Pathfinding\AStar\SortedCostNodeList.cs" />
+    <Compile Include="Game\Features\Tournaments\TeamArena.cs" />
+    <Compile Include="Game\ConquerStructures\Team.cs" />
+    <Compile Include="Game\ConquerStructures\Equipment.cs" />
+    <Compile Include="Game\ConquerStructures\Inventory.cs" />
+    <Compile Include="Game\ConquerStructures\Trade.cs" />
+    <Compile Include="Game\ConquerStructures\Society\TradePartner.cs" />
+    <Compile Include="Game\ConquerStructures\Warehouse.cs" />
+    <Compile Include="Game\Attacking\Zoning.cs" />
+    <Compile Include="Game\Features\Clans\Clan.cs" />
+    <Compile Include="Game\Features\Clans\ClanMember.cs" />
+    <Compile Include="Game\Features\Refinery\Refinery.cs" />
+    <Compile Include="Game\Features\Reincarnation\Handle.cs" />
+    <Compile Include="Game\Features\Reincarnation\ReincarnateInfo.cs" />
+    <Compile Include="Game\Features\Tournaments\KillTournament.cs" />
+    <Compile Include="Game\Features\Tournaments\Poker.cs" />
+    <Compile Include="Game\StaticEntity.cs" />
+    <Compile Include="Game\Screen.cs" />
+    <Compile Include="Database\AccountTable.cs" />
+    <Compile Include="Database\DataHolder.cs" />
+    <Compile Include="Database\EntityTable.cs" />
+    <Compile Include="Game\Entity.cs" />
+    <Compile Include="Game\Map.cs" />
+    <Compile Include="Game\Enums.cs" />
+    <Compile Include="Game\SlotMachine.cs" />
+    <Compile Include="Game\StatusStatics.cs" />
+    <Compile Include="Game\Struct.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Game\Updating.cs" />
+    <Compile Include="Game\VariableVault.cs" />
+    <Compile Include="Game\VipStatus.cs" />
+    <Compile Include="Game\Weather.cs" />
+    <Compile Include="Game\Interfaces\IKnownPerson.cs" />
+    <Compile Include="Game\Interfaces\IProf.cs" />
+    <Compile Include="Game\Interfaces\ISobNpc.cs" />
+    <Compile Include="Game\Interfaces\IBaseEntity.cs" />
+    <Compile Include="Game\Interfaces\IMapObject.cs" />
+    <Compile Include="Game\Interfaces\INpc.cs" />
+    <Compile Include="Game\Interfaces\IPacket.cs" />
+    <Compile Include="Game\Interfaces\ISkill.cs" />
+    <Compile Include="Client\AuthClient.cs" />
+    <Compile Include="Client\GameState.cs" />
+    <Compile Include="Npcs.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="System %28KhaledMohamed%29\Upgrade\SteedRace\SteedRace.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Control Npcs\Npc\ShaDowNpcControl.resx">
+      <DependentUpon>ShaDowNpcControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="System %28KhaledMohamed%29\C-Panel\Controlpanel.resx">
+      <DependentUpon>Controlpanel.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="System %28KhaledMohamed%29\C-Panel\LevelControl.resx">
+      <DependentUpon>LevelControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="System %28KhaledMohamed%29\NpcCreator\NpcCreator.resx">
+      <DependentUpon>NpcCreator.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="bin\Release\" />
+    <Folder Include="bin\x64\Debug\" />
+    <Folder Include="bin\x64\Release\" />
+    <Folder Include="KhaledMohamed-Project\JiangHu\" />
+    <Folder Include="Network\GamePackets\Skill-Team\Packets\" />
+    <Folder Include="ServerBase\Extensions\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\DebugTranslate.txt" />
+    <Content Include="bin\Debug\Mr.khled.exe" />
+    <Content Include="bin\Debug\Mr.khled.pdb" />
+    <Content Include="KhaledMohamed.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+  <PropertyGroup>
+    <PreBuildEvent>
+    </PreBuildEvent>
+  </PropertyGroup>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,5 @@
+[Attack]
+King=0
+Prince=0
+Ducke=0
+Other=0
