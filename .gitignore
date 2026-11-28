@@ -1,0 +1,6 @@
+@"
+.vs/
+bin/
+obj/
+copy-log.txt
+"@ | Add-Content .gitignore

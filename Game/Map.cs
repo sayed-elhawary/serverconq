@@ -61,15 +61,23 @@ namespace KhaledMohamed.Game
                 0
         };
 
-        public static Enums.ConquerAngle[] Angles = new Enums.ConquerAngle[] {
-            Enums.ConquerAngle.SouthWest,
-            Enums.ConquerAngle.West,
-            Enums.ConquerAngle.NorthWest,
-            Enums.ConquerAngle.North,
-            Enums.ConquerAngle.NorthEast,
-            Enums.ConquerAngle.East,
-            Enums.ConquerAngle.SouthEast,
-            Enums.ConquerAngle.South };
+        // Build the array element-by-element to avoid compiler-generated
+        // RuntimeHelpers.InitializeArray initialization under Wine.
+        public static Enums.ConquerAngle[] Angles = CreateAngles();
+
+        private static Enums.ConquerAngle[] CreateAngles()
+        {
+            Enums.ConquerAngle[] angles = new Enums.ConquerAngle[8];
+            angles[0] = Enums.ConquerAngle.SouthWest;
+            angles[1] = Enums.ConquerAngle.West;
+            angles[2] = Enums.ConquerAngle.NorthWest;
+            angles[3] = Enums.ConquerAngle.North;
+            angles[4] = Enums.ConquerAngle.NorthEast;
+            angles[5] = Enums.ConquerAngle.East;
+            angles[6] = Enums.ConquerAngle.SouthEast;
+            angles[7] = Enums.ConquerAngle.South;
+            return angles;
+        }
         public static Floor ArenaBaseFloor = null;
         public Counter EntityUIDCounter = new KhaledMohamed.Counter(400000);
         public Counter EntityUIDCounter2 = new KhaledMohamed.Counter(100000);
@@ -86,7 +94,7 @@ namespace KhaledMohamed.Game
         }
         public SafeDictionary<uint, Entity> Entities;
         public SafeDictionary<uint, Entity> AIs;
-      //  public SafeDictionary<uint, Entity> Companions;
+        //  public SafeDictionary<uint, Entity> Companions;
         public Dictionary<uint, INpc> Npcs;
         public Dictionary<uint, INpc> Statues = new Dictionary<uint, INpc>();
         public Dictionary<uint, INpc> TempNpcs = new Dictionary<uint, INpc>();
@@ -378,7 +386,7 @@ namespace KhaledMohamed.Game
             AIs = new SafeDictionary<uint, Entity>();
             FloorItems = new ConcurrentDictionary<uint, FloorItem>();
             Floor = new Floor(0, 0, id);
-           // Companions = new SafeDictionary<uint, Entity>();
+            // Companions = new SafeDictionary<uint, Entity>();
             ID = id;
             BaseID = id;
             if (path == "") path = Database.DMaps.MapPaths[id];
@@ -386,7 +394,7 @@ namespace KhaledMohamed.Game
             #region Loading floor.
             if (File.Exists(Constants.DMapsPath + "\\maps\\" + id.ToString() + ".map"))
             {
-             //   Console.WriteLine("Loading " + ID + " DMap : maps\\" + id.ToString() + ".map");
+                //   Console.WriteLine("Loading " + ID + " DMap : maps\\" + id.ToString() + ".map");
                 byte[] buff = File.ReadAllBytes(Constants.DMapsPath + "\\maps\\" + id.ToString() + ".map");
                 MemoryStream FS = new MemoryStream(buff);
                 BinaryReader BR = new BinaryReader(FS);
@@ -413,7 +421,7 @@ namespace KhaledMohamed.Game
             {
                 if (File.Exists(Constants.DMapsPath + Path))
                 {
-              //      Console.WriteLine("Loading " + ID + " DMap : " + Path);
+                    //      Console.WriteLine("Loading " + ID + " DMap : " + Path);
                     byte[] buff = File.ReadAllBytes(Constants.DMapsPath + Path);
                     MemoryStream FS = new MemoryStream(buff);
                     BinaryReader BR = new BinaryReader(FS);
@@ -471,7 +479,7 @@ namespace KhaledMohamed.Game
                 Kernel.Maps[id] = this;
             Npcs = new Dictionary<uint, INpc>();
             Entities = new SafeDictionary<uint, Entity>();
-        //    Companions = new SafeDictionary<uint, Entity>();
+            //    Companions = new SafeDictionary<uint, Entity>();
             FloorItems = new ConcurrentDictionary<uint, FloorItem>();
             ID = id;
             BaseID = baseid;
@@ -496,7 +504,7 @@ namespace KhaledMohamed.Game
             {
                 if (File.Exists(Constants.DMapsPath + "\\maps\\" + baseid.ToString() + ".map"))
                 {
-                   // Console.WriteLine("Loading " + ID + " DMap : maps\\" + id.ToString() + ".map");
+                    // Console.WriteLine("Loading " + ID + " DMap : maps\\" + id.ToString() + ".map");
                     byte[] buff = File.ReadAllBytes(Constants.DMapsPath + "\\maps\\" + baseid.ToString() + ".map");
                     MemoryStream FS = new MemoryStream(buff);
                     BinaryReader BR = new BinaryReader(FS);
@@ -519,7 +527,7 @@ namespace KhaledMohamed.Game
                 {
                     if (File.Exists(Constants.DMapsPath + Path))
                     {
-                   //     Console.WriteLine("Loading "+ID+" DMap : " + Path);
+                        //     Console.WriteLine("Loading "+ID+" DMap : " + Path);
                         FileStream FS = new FileStream(Constants.DMapsPath + Path, FileMode.Open);
                         BinaryReader BR = new BinaryReader(FS);
                         BR.ReadBytes(268);
@@ -689,20 +697,37 @@ namespace KhaledMohamed.Game
         public List<Game.Portal> Portals = new List<Game.Portal>();
         private IDisposable Timer;
 
-        public static sbyte[] XDir = new sbyte[] 
-        { 
-            -1, -2, -2, -1, 1, 2, 2, 1,
-             0, -2, -2, -2, 0, 2, 2, 2, 
-            -1, -2, -2, -1, 1, 2, 2, 1,
-             0, -1, -1, -1, 0, 1, 1, 1,
-        };
-        public static sbyte[] YDir = new sbyte[] 
+        public static sbyte[] XDir = CreateXDir();
+
+        private static sbyte[] CreateXDir()
         {
-            2,  1, -1, -2, -2, -1, 1, 2,
-            2,  2,  0, -2, -2, -2, 0, 2, 
-            2,  1, -1, -2, -2, -1, 1, 2, 
-            1,  1,  0, -1, -1, -1, 0, 1
-        };
+            sbyte[] values = new sbyte[32];
+            values[0] = -1; values[1] = -2; values[2] = -2; values[3] = -1;
+            values[4] = 1; values[5] = 2; values[6] = 2; values[7] = 1;
+            values[8] = 0; values[9] = -2; values[10] = -2; values[11] = -2;
+            values[12] = 0; values[13] = 2; values[14] = 2; values[15] = 2;
+            values[16] = -1; values[17] = -2; values[18] = -2; values[19] = -1;
+            values[20] = 1; values[21] = 2; values[22] = 2; values[23] = 1;
+            values[24] = 0; values[25] = -1; values[26] = -1; values[27] = -1;
+            values[28] = 0; values[29] = 1; values[30] = 1; values[31] = 1;
+            return values;
+        }
+
+        public static sbyte[] YDir = CreateYDir();
+
+        private static sbyte[] CreateYDir()
+        {
+            sbyte[] values = new sbyte[32];
+            values[0] = 2; values[1] = 1; values[2] = -1; values[3] = -2;
+            values[4] = -2; values[5] = -1; values[6] = 1; values[7] = 2;
+            values[8] = 2; values[9] = 2; values[10] = 0; values[11] = -2;
+            values[12] = -2; values[13] = -2; values[14] = 0; values[15] = 2;
+            values[16] = 2; values[17] = 1; values[18] = -1; values[19] = -2;
+            values[20] = -2; values[21] = -1; values[22] = 1; values[23] = 2;
+            values[24] = 1; values[25] = 1; values[26] = 0; values[27] = -1;
+            values[28] = -1; values[29] = -1; values[30] = 0; values[31] = 1;
+            return values;
+        }
         public SafeConcurrentDictionary<uint, StaticEntity> StaticEntities = new SafeConcurrentDictionary<uint, StaticEntity>();
         public void AddStaticEntity(StaticEntity item)
         {
@@ -788,7 +813,7 @@ namespace KhaledMohamed.Game
                         npc.Y = reader.ReadUInt16("celly");
                         npc.effect = reader.ReadString("effect");
                         npc.MapID = ID;
-                       
+
                         AddNpc(npc);
                     }
                 }
@@ -896,7 +921,7 @@ namespace KhaledMohamed.Game
                                     entity.MonsterInfo.Owner = entity;
                                     entity.Name = mt.Name;
                                     entity.MinAttack = mt.MinAttack;
-                                    entity.MaxAttack = entity.MagicAttack = mt.MaxAttack;   
+                                    entity.MaxAttack = entity.MagicAttack = mt.MaxAttack;
                                     entity.Hitpoints = entity.MaxHitpoints = mt.Hitpoints;
                                     entity.Defence = mt.Defence;
                                     entity.Body = mt.Mesh;
@@ -939,7 +964,7 @@ namespace KhaledMohamed.Game
                                 }
                             }
                         }
-                        
+
                     }
                     catch (Exception e) { Program.SaveException(e); }
                     if (mycount != 0)
@@ -1260,10 +1285,10 @@ namespace KhaledMohamed.Game
             Bounds = new Size(width, height);
             Locations = new DMapPointFlag[width, height];
         }
-        
+
         public ushort ID;
         public Counter EntityUIDCounter = new Counter(400000);
-        
+
         private void AddEntity(Entity entity)
         {
             throw new NotImplementedException();
